@@ -1,0 +1,24 @@
+assemble:
+    -   fromTask: bootJar
+liferay-devcon-etc-spring-boot-oahs:
+    .serviceAddress: localhost:58081
+    .serviceScheme: http
+    name: Liferay Devcon Etc Spring Boot OAuth Application Headless Server
+    scopes:
+        -   c_article.everything
+        -   Liferay.Headless.Admin.User.everything
+        -   Liferay.Object.Admin.REST.everything.read
+    type: oAuthApplicationHeadlessServer
+    userAccountScreenName: default-service-account
+liferay-learn-etc-spring-boot-oaua:
+    .serviceAddress: localhost:58081
+    .serviceScheme: http
+    name: Liferay Learn Etc Spring Boot OAuth Application User Agent
+    scopes:
+        -   c_article.everything
+    type: oAuthApplicationUserAgent
+liferay-learn-etc-spring-boot-object-action-course:
+    name: Liferay Learn Etc Spring Boot Object Action Course
+    oAuth2ApplicationExternalReferenceCode: liferay-learn-etc-spring-boot-oaua
+    resourcePath: /object/action/course
+    type: objectAction

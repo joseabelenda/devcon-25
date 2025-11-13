@@ -1,0 +1,156 @@
+.ai-icon {
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 32 32'%3E%3Cmask id='mask0_531_5597' style='mask-type:alpha' maskUnits='userSpaceOnUse' x='8' y='8' width='16' height='16'%3E%3Cpath d='M19 11C18.859 11 18.7224 11.0489 18.6133 11.1382C18.5043 11.2276 18.4296 11.352 18.4019 11.4903L17.8807 14.0963C17.842 14.2899 17.7469 14.4677 17.6073 14.6073C17.4677 14.7469 17.2899 14.842 17.0963 14.8808L14.4903 15.4019C14.352 15.4296 14.2277 15.5043 14.1383 15.6134C14.0489 15.7224 14.0001 15.859 14.0001 16C14.0001 16.141 14.0489 16.2776 14.1383 16.3866C14.2277 16.4957 14.352 16.5704 14.4903 16.5981L17.0963 17.1193C17.2899 17.158 17.4677 17.2531 17.6073 17.3927C17.7469 17.5323 17.842 17.7101 17.8807 17.9037L18.4019 20.5097C18.4296 20.648 18.5043 20.7723 18.6134 20.8617C18.7224 20.9511 18.859 20.9999 19 20.9999C19.141 20.9999 19.2776 20.9511 19.3866 20.8617C19.4957 20.7723 19.5704 20.648 19.5981 20.5097L20.1193 17.9037C20.158 17.7101 20.2531 17.5323 20.3927 17.3927C20.5323 17.2531 20.7101 17.158 20.9037 17.1193L23.5097 16.5981C23.648 16.5704 23.7723 16.4957 23.8617 16.3866C23.9511 16.2776 23.9999 16.141 23.9999 16C23.9999 15.859 23.9511 15.7224 23.8617 15.6134C23.7723 15.5043 23.648 15.4296 23.5097 15.4019L20.9037 14.8808C20.7101 14.842 20.5323 14.7469 20.3927 14.6073C20.2531 14.4677 20.158 14.2899 20.1193 14.0963L19.5981 11.4903C19.5704 11.352 19.4957 11.2276 19.3867 11.1382C19.2776 11.0489 19.141 11 19 11ZM11 8C10.7115 8 10.4653 8.20859 10.4178 8.49319L10.2603 9.43828C10.2261 9.64388 10.1284 9.83364 9.98101 9.98103C9.83362 10.1284 9.64385 10.2261 9.43825 10.2603L8.49316 10.4178C8.20859 10.4653 8 10.7115 8 11C8 11.2885 8.20859 11.5348 8.49319 11.5822L9.43828 11.7397C9.64387 11.774 9.83362 11.8716 9.98099 12.019C10.1284 12.1664 10.226 12.3561 10.2603 12.5617L10.4178 13.5068C10.4653 13.7914 10.7115 14 11 14C11.2885 14 11.5348 13.7914 11.5822 13.5068L11.7397 12.5617C11.774 12.3561 11.8716 12.1664 12.019 12.019C12.1664 11.8716 12.3561 11.774 12.5617 11.7397L13.5068 11.5822C13.7914 11.5347 14 11.2885 14 11C14 10.7115 13.7914 10.4653 13.5068 10.4178L12.5617 10.2603C12.3561 10.226 12.1664 10.1284 12.019 9.98101C11.8716 9.83363 11.774 9.64388 11.7397 9.43828L11.5822 8.49319C11.5348 8.20859 11.2885 8 11 8ZM12.3787 20.4851C12.2576 20.9698 11.9593 21.2602 11.4851 21.3787C10.8543 21.5364 10.8543 22.4636 11.4851 22.6213C11.9593 22.7398 12.2576 23.0302 12.3787 23.5149C12.5364 24.1457 13.4636 24.1457 13.6213 23.5149C13.7398 23.0407 14.0302 22.7424 14.5149 22.6213C15.1457 22.4636 15.1457 21.5364 14.5149 21.3787C14.0407 21.2602 13.7424 20.9698 13.6213 20.4851C13.4636 19.8543 12.5364 19.8543 12.3787 20.4851Z' fill='black'/%3E%3C/mask%3E%3Cg mask='url(%23mask0_531_5597)'%3E%3Crect x='8' y='8' width='16' height='16' fill='%230B5FFF'/%3E%3C/g%3E%3C/svg%3E");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: contain;
+	display: inline-block;
+	height: 32px;
+	width: 32px;
+}
+
+.beta-tag {
+	background: #2563eb;
+	border-radius: 4px;
+	color: white;
+	font-size: 0.7rem;
+	padding: 2px 6px;
+}
+
+.learn-ai-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    overflow: hidden;
+}
+
+.card-header {
+    align-items: center;
+    background-color: #f7f9fc;
+    display: flex;
+    padding: 16px;
+}
+
+.header-icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.card-header h2 {
+    color: #333;
+    font-size: 1.5em;
+    font-weight: 600;
+    margin: 0;
+}
+
+.card-body {
+    padding: 16px 16px 16px 16px;
+}
+
+.card-body p {
+    line-height: 1.5;
+    color: #555;
+}
+
+/* Conteúdo Expansível */
+.expandable-content {
+    /* Define a altura máxima inicial para o estado expandido */
+    max-height: 1000px; 
+    transition: max-height 0.5s ease-in-out; /* Transição suave */
+    overflow: hidden; /* Esconde o conteúdo que exceder */
+}
+
+.collapsed {
+    /* Altura máxima para o estado colapsado - precisa ser menor que o conteúdo visível */
+    max-height: 120px; 
+}
+
+/* Lista de Passos */
+.expandable-content ol {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.expandable-content li {
+    margin-bottom: 15px;
+}
+
+.expandable-content strong {
+    color: #007bff;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.expandable-content li p {
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Footer (Sugestões) */
+.card-footer {
+    padding: 16px;
+    background-color: #f7f9fc;
+}
+
+.card-footer hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0 16px;
+}
+
+.card-footer h3 {
+    font-size: 1.1em;
+    font-weight: 600;
+    margin-top: 0;
+    color: #333;
+}
+
+.suggestion-list {
+    list-style: none;
+    padding: 0;
+}
+
+.suggestion-list li {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    color: #007bff;
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.suggestion-icon {
+    margin-right: 10px;
+    color: #007bff;
+}
+
+.toggle-button {
+    background: none;
+    border: 1px solid #007bff;
+    color: #007bff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+    display: block;
+    width: 100%;
+}
+
+.toggle-container {
+	width: 100%;
+	display: block;
+	padding: 15px 15px;
+}
+
+.toggle-button:hover {
+    background-color: #007bff;
+    color: #ffffff;
+}

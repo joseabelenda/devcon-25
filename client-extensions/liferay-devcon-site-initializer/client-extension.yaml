@@ -1,0 +1,13 @@
+liferay-devcon-site-initializer:
+    name: Liferay Devcon Site Initializer
+    oAuthApplicationHeadlessServer: liferay-devcon-site-initializer-oahs
+    siteExternalReferenceCode: LIFERAY_DEVCON
+    siteName: Liferay Devcon
+    type: siteInitializer
+liferay-devcon-site-initializer-oahs:
+    .serviceAddress: localhost:8080
+    .serviceScheme: http
+    name: Liferay Devcon Site Initializer OAuth Application Headless Server
+    scopes:
+        -   Liferay.Headless.Site.everything
+    type: oAuthApplicationHeadlessServer

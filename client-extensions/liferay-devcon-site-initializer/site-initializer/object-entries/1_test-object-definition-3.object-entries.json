@@ -1,0 +1,17 @@
+{
+	"object-entries": [
+		{
+			"externalReferenceCode": "KNOWLEDGE-ARTICLE-1",
+			"authorEmailAddress": "author1@liferay.com",
+			"authorName": "Author 1",
+			"content_i18n": {
+				"en_US": "<section id=\"issue\">\n<h2>Issue</h2>\n<div>\n<ul>\n<li>The user session expires in about 10-15 minutes inactivity, even if session.timeout.auto.extend is set to true, and session.timeout and session.timeout.auto.extend.offset are all configured. The issue only occurs when using Google Chrome.</li>\n</ul>\n</div>\n</section>\n<section id=\"environment\">\n<h2>Environment</h2>\n<div>\n<ul>\n<li>DXP 7.3</li>\n</ul>\n</div>\n</section>\n<section id=\"resolution\">\n<h2>Resolution</h2>\n<div>\n<ul>\n<li><span>The issue happens when the setInterval in Liferay's session.js file dramatically slows down. Since the interval is not checked in a period of a minute, by the time session would be extended, it is already expired in the server. The session expiration happens only with Google Chrome and typically when the session.timeout is low (e.g. 2 minutes) and session.timeout.auto.extend.offset is less than 60.</span></li>\n<li><span><span>To maintain the session please follow the below workaround: increase the <a href=\"http://session.timeout.auto/\" rel=\"noreferrer\">session.timeout.auto</a>.extend.offset to above 60 (one minute) and the session.timeout above 2. For example, add these values to your portal-ext.properties file:</span></span></li>\n</ul>\n<pre class=\"wysiwyg-indent4\">session.timeout=3<br>session.timeout.auto.extend=true<br>session.timeout.auto.extend.offset=70<span></span></pre>\n</div>\n</section>\n<section id=\"additionalInformation\">\n<h2>Additional Information</h2>\n<div>\n<ul>\n<li>\n<p><span> This </span>behavior was introduced in Chrome 88 (released in January '21) when certain conditions are found. For details please see this external article: <a href=\"https://usefulangle.com/web-updates/post/110/chrome-88-will-throttle-timers-1-minute\" target=\"_blank\" rel=\"noopener\">Chrome 88+ Will Throttle Timers to 1 Minute in Certain Conditions</a></p>\n</li>\n</ul>\n</div>\n</section>\n<p> </p>"
+			},
+  			"name": "Session timeout auto extend fails with Google Chrome",
+			"title_i18n": {
+    			"en_US": "Session timeout auto extend fails with Google Chrome"
+  			}
+		}
+	],
+	"objectDefinitionName": "KnowledgeArticle"
+}

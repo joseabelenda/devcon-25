@@ -1,0 +1,15 @@
+assemble:
+    -   from: batch
+        into: batch
+liferay-devcon-batch:
+    name: Liferay Devcon Batch
+    oAuthApplicationHeadlessServer: liferay-devcon-batch-oahs
+    type: batch
+liferay-devcon-batch-oahs:
+    .serviceAddress: localhost:8080
+    .serviceScheme: http
+    name: Liferay Devcon Batch OAuth Application Headless Server
+    scopes:
+        -   Liferay.Headless.Batch.Engine.everything
+        -   Liferay.Object.Admin.REST.everything
+    type: oAuthApplicationHeadlessServer
